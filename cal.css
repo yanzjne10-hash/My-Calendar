@@ -1,0 +1,105 @@
+@media screen and (min-width: 600px) {
+	main {
+		display: flex;
+	}
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: url("pic.jpg") no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.calendar {
+    position: relative;
+    background-color: rgba(255,250,240,0.6);
+    padding: 45px;
+    border-radius: 20px;
+    width: 500px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.7);
+}
+
+.month {
+	background:url("idk.jpg") no-repeat center center/cover;
+	color:#006600;
+	font-size:26px;
+	font-weight:bold;
+	padding:14px;
+	font-family: cursive, sans-serif;
+	text-shadow: 2px 2px 4px #fff9e6;
+}
+
+.calendar p {
+    margin: 0 0 15px 0;
+	font-family:courier new;
+	color:black;
+	font-size:35px;
+	font-weight:bold;
+	text-shadow: 2px 2px 6px #f2d9f2;
+}
+
+table {
+    width: 100%;
+    
+}
+
+th, td {
+    padding: 12px;
+    font-size:20px;
+	box-shadow: 0 10px 25px rgba(245,245,245,0.4);
+	outline-style: groove;
+	outline-color: gray;
+	outline-width: medium;
+}
+
+th {
+    color:black;
+}
+
+td {
+    color: #333;
+}
+
+.bday {
+    position: relative;
+    width: 44px;
+    height: 20px;
+    background-image: url("day.jpg");
+	opacity: 0.7;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.date {
+	font-weight:bold;
+    color: #ecb3ff;
+    font-size: 18px;
+}
+
+
+.flower {
+    width: 85px;
+    height: 85px;
+    background: pink;
+    border-radius: 50%;
+    position: absolute;
+    opacity: 0.7;
+}
+
+.f1 {
+    top: -30px;
+    left: -35px;
+}
+
+.f2 {
+    bottom: -30px;
+    right: -45px;
+    background: lightgreen;
+}	
