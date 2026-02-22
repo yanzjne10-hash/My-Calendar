@@ -17,9 +17,9 @@ body {
 .calendar {
     position: relative;
     background-color: rgba(255,250,240,0.6);
-    padding: 45px;
+    padding: 40px;
     border-radius: 20px;
-    width: 500px;
+    width: 520px;
     text-align: center;
     box-shadow: 0 10px 25px rgba(0,0,0,0.7);
 }
@@ -27,7 +27,7 @@ body {
 .month {
 	background:url("idk.jpg") no-repeat center center/cover;
 	color:#006600;
-	font-size:26px;
+	font-size:30px;
 	font-weight:bold;
 	padding:14px;
 	font-family: cursive, sans-serif;
@@ -67,7 +67,7 @@ td {
 
 .bday {
     position: relative;
-    width: 44px;
+    width: 50px;
     height: 20px;
     background-image: url("day.jpg");
 	opacity: 0.7;
